@@ -1,0 +1,79 @@
+<html>
+
+<head>
+<title>CS690 Project: Modernizing the Dark Ages Talker: Analysis of Design Choices</title>
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000">
+
+<p><strong>Analysis of Design Choices<br>
+CS690 Project<br>
+Jeffrey K. Brown<br>
+5/4/03</strong></p>
+
+<p>I was faced with a dilemna.&nbsp; I knew I needed a socket server, a database, a telnet
+interface and a web page interface.&nbsp; The question was one of how they fit together.
+&nbsp; I&nbsp; came up with three possibilities and thought about them at length.&nbsp; I
+decided to diagram them and discuss them with Professor Sonderegger to hear her opinion on
+them.&nbsp; In the end, I decided upon Design 3.</p>
+
+<p>Lets take a closer look at the three Designs.</p>
+
+<p>&nbsp;</p>
+
+<hr>
+
+<p><strong>Design 1:</strong></p>
+
+<p><img src="design1.gif" width="600" height="300" alt="Design Choice 1"></p>
+
+<p>In this approach, the web interface would directly communicate with the database.
+&nbsp; The telnet interfaces would talk to the Socket Server, which would maintain the
+connections and also talk to the database on behalf of each connection.&nbsp; This was my
+original idea, but I decided against this choice for two main reasons.&nbsp; First,
+because the web interface talked to the system one way, and the socket server interface
+talked another way, I would have to implement each command twice.&nbsp; This double coding
+to satisfy both interfaces proved to be the biggest turnoff.&nbsp; Secondly, the tons of
+hits to the database may impact performance.</p>
+
+<p>&nbsp;</p>
+
+<hr>
+
+<p><strong>Design 2:</strong></p>
+
+<p><img src="design2.gif" width="600" height="300" alt="Design Choice 2"></p>
+
+<p>Design 2 attempted to overcome the double coding shortfalls of Design 1.&nbsp; The web
+interface and the telnet interface would both communicate directly to the database, like
+before.&nbsp; The difference would be that there is a third &quot;server-type&quot;
+element called the Parser.&nbsp; The Parser would read the Input Table, which is populated
+by the user input coming from each interface.&nbsp; The Parser would then translate the
+input into the appropriate output table and then the Web interface and Socket interfaces
+would query the output table for some output and produce it for the users when it appears.</p>
+
+<p>I liked this approach very much, because it provided a standard approach for either
+(and other) interfaces.&nbsp; In the event where someone would like to run a talker
+without a web interface, or a web interface without a socket interface, this would be
+great.&nbsp; Of course, the shortcoming to this would be the database hits.&nbsp; There
+would still be lots of them.</p>
+
+<hr>
+
+<p><strong>Design 3:</strong></p>
+
+<p><img src="design3.gif" width="600" height="300" alt="Design Choice 3"></p>
+
+<p>Design 3 is the simplest one.&nbsp; The web interface would be achieved using a
+combination of Java Applets and socket communication, while the Telnet interface would
+work the way it usually does.&nbsp; The web interface would have to send special input
+codes so that the socket server realizes that it is a web interface talking rather than a
+socket interface, so it would send data parsed in that particular way.&nbsp; Because the
+communication is not handled by the database, our database acecsses are no longer a
+problem.&nbsp; We will still use the database for user and environmental data.</p>
+
+<hr>
+
+<p>Now that I have decided upon a design strategy, I can begin implementing the design.</p>
+</body>
+</html>
