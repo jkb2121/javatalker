@@ -41,6 +41,5 @@ So, maybe someday I'll look into these TODO's, but maybe I never will.
 * TODO: Maybe include a screenshot or two
 * TODO: Clean up the Database Creation scripts a little better.
 * TODO: Import the Help Files?
-* TODO: If I ever find the JavaBot code, I'll load that in here, too.
 * TODO: I think I have the C socket program somewhere, too, that I can include.
 * TODO: Maybe pick and put an OSS license in there?

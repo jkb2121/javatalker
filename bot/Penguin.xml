@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<JavaBot>
+	<server>localhost</server>
+        <port>2122</port>
+        <username>penguin</username>
+        <password>*********</password>
+	<killphrase>Quiet, Fool!</killphrase>
+        <goodbye>brb</goodbye>
+        <master>jkb</master>
+        <spam>Spam, Wonderful Spam</spam>
+	<triggers>
+		<trigger>
+			<stimulus>hello %B</stimulus>
+			<response>whats up, %U?</response>
+		</trigger>
+		<trigger>
+			<stimulus>hi %B</stimulus>
+			<response>yo!</response>
+		</trigger>
+		<trigger>
+			<stimulus>yawn</stimulus>
+			<response>Quit that!  You're making me yawn, too!</response>
+		</trigger>
+		<trigger>
+			<stimulus>grins</stimulus>
+			<response>;makes his stupid face again</response>
+		</trigger>
+                <trigger>
+                      <stimulus>You slowly drift away to dreamland...</stimulus>
+                    <response>I'm awake!  I'm awake!</response>
+                </trigger>
+                <trigger>
+			<stimulus>A slight roar is heard way off in the distance</stimulus>
+			<response>;looks around for the source of the roaring...</response>
+		</trigger>
+                <trigger>
+                        <stimulus>it goin</stimulus>
+                        <response>pretty good, you?</response>
+                </trigger>
+                <trigger>
+                        <stimulus>hey hey</stimulus>
+                        <response>hi %U</response>
+                </trigger>
+                <trigger>
+                        <stimulus>soft breeze brushes through your hair</stimulus>
+                        <response>;yawns</response>
+                </trigger>
+                <trigger>
+                        <stimulus>stepped on by a tyranosaurus rex</stimulus>
+                        <response>fucking t-rexes!  they think the own the road!</response>
+                </trigger>
+                <trigger>
+                        <stimulus>tells you:</stimulus>
+                        <response>.t %U ;)</response>
+                </trigger>
+                <trigger>
+                        <stimulus>asks you:</stimulus>
+                        <response>/%U shrugs</response>
+                </trigger>
+                <trigger>
+			<stimulus>Rustling in a near by bush makes</stimulus>
+			<response>;looks at the rustling bush... Hey you kids get a room!!</response>
+		</trigger>
+                <trigger>
+                        <stimulus>QUICK!!! DUCK!!!</stimulus>
+                        <response>;ducks  Damn ducks!</response>
+                </trigger>
+                <trigger>
+                        <stimulus>pokes %B</stimulus>
+                        <response>;pokes %U back</response>
+                </trigger>
+
+	</triggers>
+</JavaBot> 

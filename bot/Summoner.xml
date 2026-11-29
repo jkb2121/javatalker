@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<JavaBot>
+	<server>localhost</server>
+        <port>2122</port>
+        <username>summoner</username>
+        <password>password</password>
+	<killphrase>Quiet, Fool!</killphrase>
+        <goodbye>brb</goodbye>
+        <master>jkb</master>
+	<spam>Line to Spam... Delete this if you don't want to spam...</spam>
+	<triggers>
+		<trigger>
+			<stimulus>hello %B</stimulus>
+			<response>whats up, %U?</response>
+		</trigger>
+		<trigger>
+			<stimulus>hi %B</stimulus>
+			<response>yo!</response>
+		</trigger>
+		<trigger>
+			<stimulus>yawn</stimulus>
+			<response>Quit that!  You're making me yawn, too!</response>
+		</trigger>
+		<trigger>
+			<stimulus>grins</stimulus>
+			<response>;makes his stupid face again</response>
+		</trigger>
+                <trigger>
+                      <stimulus>You slowly drift away to dreamland...</stimulus>
+                    <response>I'm awake!  I'm awake!</response>
+                </trigger>
+	</triggers>
+</JavaBot> 
